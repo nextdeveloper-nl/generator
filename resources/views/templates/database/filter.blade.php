@@ -152,10 +152,10 @@ public function {{$functionName}}($value)
     }
 
     @if(!($snakeFunctionName == 'iam_user_id' || $snakeFunctionName == 'iam_account_id'))
-    //  This is an alias function of {{ $fieldName }}
+    //  This is an alias function of {{ $functionName }}
     public function {{ $snakeFunctionName }}($value)
     {
-    return $this->{{ $fieldName }}($value);
+    return $this->{{ $functionName }}($value);
     }
     @endif
 
